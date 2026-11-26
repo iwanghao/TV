@@ -16,8 +16,8 @@
         }
       ],
       "attributes": [],
-      "versionCode": 572,
-      "versionName": "5.7.2",
+      "versionCode": 574,
+      "versionName": "5.7.4",
       "outputFile": "leanback-armeabi_v7a.apk"
     },
     {
@@ -29,8 +29,8 @@
         }
       ],
       "attributes": [],
-      "versionCode": 572,
-      "versionName": "5.7.2",
+      "versionCode": 574,
+      "versionName": "5.7.4",
       "outputFile": "leanback-arm64_v8a.apk"
     }
   ],
